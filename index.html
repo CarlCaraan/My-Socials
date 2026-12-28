@@ -50,7 +50,6 @@
 				<h3>Your Visits</h3>
 				<div class="box-body center">
 					<div id="counter">000001</div>
-					<p>times you've been here</p>
 				</div>
 			</div>
 		</div>
@@ -86,13 +85,11 @@
 
 <script type="text/javascript">
 //<![CDATA[
-// Counts this visitor's own visits (saved in their browser)
-var visits = 1;
+// Visit counter: adds 1 every time this browser opens the page
 try {
-	visits = (parseInt(localStorage.getItem('visits'), 10) || 0) + 1;
-	localStorage.setItem('visits', visits);
+	localStorage.visits = Number(localStorage.visits || 0) + 1;
+	document.getElementById('counter').innerHTML = localStorage.visits.padStart(6, '0');
 } catch (e) {}
-document.getElementById('counter').innerHTML = ('000000' + visits).slice(-6);
 
 // Respect the visitor's "reduce motion" setting
 if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {

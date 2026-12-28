@@ -85,7 +85,7 @@ a:hover {
   list-style: none;
   border-top: 1px solid #0a3c66;
   border-bottom: 1px solid #000;
-  background: #111 linear-gradient(#6b6f73, #3a3d40 50%, #1a1b1d 50%, #2f3235);
+  background: #2a2c2e;
 }
 #nav li {
   float: left;
@@ -102,7 +102,7 @@ a:hover {
 }
 #nav a:hover,
 #nav a.current {
-  background: #b04400 linear-gradient(#f0a060, #d0661a 50%, #a84000 50%, #c65a12);
+  background: #b84a00;
 }
 
 #news {
@@ -167,7 +167,6 @@ a:hover {
 
 #counter {
   display: inline-block;
-  margin-bottom: 6px;
   padding: 2px 6px 2px 10px;
   font: bold 22px / 1.3 "Courier New", Courier, monospace;
   letter-spacing: 4px;
