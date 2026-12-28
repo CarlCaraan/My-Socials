@@ -1,17 +1,8 @@
-@font-face {
-  font-family: "Helvetica Now Display";
-  src: url("../fonts/HelveticaNowDisplay-Regular.ttf");
-}
-@font-face {
-  font-family: "Helvetica Now Text";
-  src: url("../fonts/HelveticaNowText-Regular.ttf");
-}
-
 // ========= GLOBAL VARIABLE =========
 // All Fonts
-$font-header: "Helvetica Now Display", sans-serif;
-$font-body: "Helvetica Now Text", sans-serif;
+$font-body: "Lucida Grande", "Lucida Sans Unicode", "Trebuchet MS", Verdana, sans-serif;
 
 // All Colors
-$primary-app-color: #2d3436;
-$body-background: #f1f1f1;
+$sky-top: #2f8fd0;
+$sky-bottom: #0c3f73;
+$heading: #0f5f9f;

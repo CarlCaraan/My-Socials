@@ -2,156 +2,86 @@
 <html lang="en">
 
 <head>
+    <meta charset="utf-8">
     <title>Carl Caraan | Social Links</title>
     <link rel="icon" href="./assets/images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
-    <!-- Bootstrap CSS v5.2.0-beta1 -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css">
-
-    <!-- Main Custom CSS -->
+    <!-- Main Custom CSS (compiled from assets/scss/main.scss) -->
     <link rel="stylesheet" href="./assets/dist/css/main.css">
-
-    <!-- Bootstrap Breakpoints -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-
-    <!-- FontAwesome CDN  -->
-    <script src="https://kit.fontawesome.com/fbaf02a1c1.js"></script>
-
-    <!-- Jquery -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 </head>
 
 <body>
     <!-- Start Main Content -->
-    <div class="container page__content">
-        <!-- Start Messenger API -->
-        <div id="fb-root"></div>
-        <div id="fb-customer-chat" class="fb-customerchat">
+    <main class="panel">
+        <div class="panel__inner">
+            <!-- Start Profile -->
+            <div class="profile">
+                <div class="profile__photo">
+                    <img class="profile__img" src="./assets/images/avatar-small.jpg" alt="Carl Caraan" width="152"
+                        height="152">
+                    <div class="badge">
+                        <svg class="badge__star" viewBox="0 0 100 100" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="badge-fill" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0" stop-color="#ffb52e" />
+                                    <stop offset="1" stop-color="#d84a00" />
+                                </linearGradient>
+                            </defs>
+                            <path fill="url(#badge-fill)" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"
+                                d="M50 3 58.3 14.5 70.2 6.6 73.3 20.5 87.4 18.1 84.9 32.2 98 38 88 50 98 62 84.9 67.8 87.4 81.9 73.3 79.5 70.2 93.4 58.3 85.5 50 97 41.7 85.5 29.8 93.4 26.7 79.5 12.6 81.9 15.1 67.8 2 62 12 50 2 38 15.1 32.2 12.6 18.1 26.7 20.5 29.8 6.6 41.7 14.5Z" />
+                        </svg>
+                        <span class="badge__text">Hi!</span>
+                    </div>
+                </div>
+                <div>
+                    <h1 class="profile__name">Carl Caraan</h1>
+                    <h2 class="profile__title">Social Links</h2>
+                </div>
+            </div>
+            <!-- End Profile -->
+
+            <hr class="divider">
+
+            <!-- Start Links -->
+            <nav class="links" aria-label="Social links">
+                <a class="glossy-btn glossy-btn--facebook" href="https://www.facebook.com/caraancarl/" target="_blank"
+                    rel="noopener">
+                    <img src="./assets/images/icons/facebook.svg" alt="" width="32" height="32">
+                    <span>Facebook</span>
+                </a>
+                <a class="glossy-btn glossy-btn--instagram" href="https://www.instagram.com/dev_plousious/"
+                    target="_blank" rel="noopener">
+                    <img src="./assets/images/icons/instagram.svg" alt="" width="32" height="32">
+                    <span>Instagram</span>
+                </a>
+                <a class="glossy-btn glossy-btn--steam" href="https://steamcommunity.com/id/MySteamProfileLink/"
+                    target="_blank" rel="noopener">
+                    <img src="./assets/images/icons/steam.svg" alt="" width="32" height="32">
+                    <span>Steam</span>
+                </a>
+                <a class="glossy-btn glossy-btn--github" href="https://github.com/CarlCaraan" target="_blank"
+                    rel="noopener">
+                    <img src="./assets/images/icons/github.svg" alt="" width="32" height="32">
+                    <span>Github</span>
+                </a>
+                <a class="glossy-btn glossy-btn--portfolio" href="https://dev-caraan.netlify.app/" target="_blank"
+                    rel="noopener">
+                    <img src="./assets/images/icons/globe.svg" alt="" width="32" height="32">
+                    <span>Portfolio</span>
+                </a>
+                <a class="glossy-btn glossy-btn--formal" href="https://carlcaraan.vercel.app/" target="_blank"
+                    rel="noopener">
+                    <img src="./assets/images/icons/globe.svg" alt="" width="32" height="32">
+                    <span>Formal Portfolio</span>
+                </a>
+            </nav>
+            <!-- End Links -->
         </div>
-        <script>
-            var chatbox = document.getElementById('fb-customer-chat');
-            chatbox.setAttribute("page_id", "105571677920395");
-            chatbox.setAttribute("attribution", "biz_inbox");
-            window.fbAsyncInit = function () {
-                FB.init({
-                    xfbml: true,
-                    version: 'v14.0'
-                });
-            };
-            (function (d, s, id) {
-                var js, fjs = d.getElementsByTagName(s)[0];
-                if (d.getElementById(id)) return;
-                js = d.createElement(s); js.id = id;
-                js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
-                fjs.parentNode.insertBefore(js, fjs);
-            }(document, 'script', 'facebook-jssdk'));
-        </script>
-        <!-- End Messenger API -->
-
-        <div class="stack__container">
-            <!-- Start Image -->
-            <div class="img mb-4">
-                <img class="img__avatar img-fluid rounded-circle animate__fadeIn" src="./assets/images/avatar.jpg"
-                    alt="image" loading="lazy">
-                <figcaption class="img__caption">Hi,👋</figcaption>
-            </div>
-            <!-- End Image -->
-
-            <h4 class="center mb-5 fw-bold animate__moveInUp">Social Links</h4>
-            <div class="row">
-                <div class="col-md-6">
-                    <a class="btn custom-btn w-100 mb-4 animate__moveInLeft" href="https://www.facebook.com/caraancarl/"
-                        target="_blank" data-tilt data-tilt-glare data-tilt-max-glare="0.8" data-tilt-max="15"
-                        data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fab fa-facebook"></i>
-                            Facebook
-                        </div>
-                    </a>
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInRight"
-                        href="https://steamcommunity.com/id/MySteamProfileLink/" target="_blank" data-tilt
-                        data-tilt-glare data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300"
-                        data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fab fa-steam"></i>
-                            Steam
-                        </div>
-                    </a>
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInBottom"
-                        href="https://dev-caraan.netlify.app/" target="_blank" data-tilt data-tilt-glare
-                        data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fas fa-globe"></i>
-                            Portfolio
-                        </div>
-                    </a>
-                </div>
-                <div class="col-md-6">
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInLeft"
-                        href="https://www.instagram.com/dev_plousious/" target="_blank" data-tilt data-tilt-glare
-                        data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fab fa-instagram"></i>
-                            Instagram
-                        </div>
-                    </a>
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInRight"
-                        href="https://github.com/CarlCaraan" target="_blank" data-tilt data-tilt-glare
-                        data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fab fa-github"></i>
-                            Github
-                        </div>
-                    </a>
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInBottom"
-                        href="https://carlcaraan.vercel.app/" target="_blank" data-tilt data-tilt-glare
-                        data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fas fa-globe"></i>
-                            Formal Portfolio
-                        </div>
-                    </a>
-                </div>
-            </div>
-            <!-- <div class="row center">
-                <div class="col-md-6">
-                    <a class="btn custom-btn w-100 text-start mb-4 animate__moveInBottom"
-                        href="https://dev-caraan.netlify.app/" target="_blank" data-tilt data-tilt-glare
-                        data-tilt-max-glare="0.8" data-tilt-max="15" data-tilt-speed="300" data-tilt-perspective="500">
-                        <div class="center">
-                            <i class="fas fa-globe"></i>
-                            Carl Caraan
-                        </div>
-                    </a>
-                </div>
-            </div> -->
-        </div> <!-- End Stack Container -->
-
-
-    </div> <!-- End Container -->
+    </main>
     <!-- End Main Content -->
 
-    <!-- ========= Start Footer ========= -->
-    <footer class="footer animate__moveInBottom container">
-        <hr class="socket">
-        <div class="center">
-            <small class="pb-4 fw-bold">Copyright &copy; 2022 Carl Caraan All Rights Reserved.</small>
-        </div>
-    </footer>
-    <!-- ========= End Footer ========= -->
-
-    <!-- ========= ALL SCRIPTS ========= -->
-    <!-- Bootstrap JavaScript Libraries -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.min.js"></script>
-
-    <!-- Tilt JS -->
-    <script src="./assets/js/tilt.jquery.js"></script>
+    <footer class="footer">Copyright &copy; 2012 Carl Caraan All Rights Reserved.</footer>
 </body>
 
 </html>
