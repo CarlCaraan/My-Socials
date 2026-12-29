@@ -12,9 +12,9 @@ body {
   padding: 20px 0;
   font: 12px/1.6 $font-body;
   color: #333;
-  // Small, low-quality JPEGs stretched to double size for the blurry old look
-  background: url("../../images/bg-top.jpg") repeat-x 0 0 / 256px 480px,
-    #1c5d99 url("../../images/bg.jpg") repeat 0 0 / 256px 256px;
+  // Low-quality JPEGs for the slightly worn old look
+  background: url("../../images/bg-top.jpg?v=2") repeat-x,
+    #1c5d99 url("../../images/bg.jpg?v=2");
 }
 a {
   color: $link;
