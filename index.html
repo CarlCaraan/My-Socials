@@ -86,13 +86,14 @@
 <script type="text/javascript">
 //<![CDATA[
 // Page visits: total from all visitors, kept by the free Abacus counter service
+var startCount = 5670; // the display starts from this number
 fetch('https://abacus.jasoncameron.dev/hit/carlcaraan-my-socials/visits')
 	.then(function (response) {
 		if (!response.ok) throw new Error('Counter error ' + response.status);
 		return response.json();
 	})
 	.then(function (data) {
-		document.getElementById('counter').textContent = data.value + (data.value === 1 ? ' time' : ' times');
+		document.getElementById('counter').textContent = (startCount + data.value).toLocaleString('en-US') + ' times';
 	})
 	.catch(function () {
 		document.getElementById('counter').textContent = 'Not available';
