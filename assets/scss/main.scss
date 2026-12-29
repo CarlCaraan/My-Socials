@@ -12,10 +12,9 @@ body {
   padding: 20px 0;
   font: 12px/1.6 $font-body;
   color: #333;
-  background: #12508c;
-  background-image: linear-gradient(rgba(150, 215, 250, 0.85), rgba(18, 80, 140, 0) 420px),
-    repeating-linear-gradient(135deg, #165a9b 0 4px, #12508c 4px 8px);
-  background-repeat: no-repeat, repeat;
+  // Small, low-quality JPEGs stretched to double size for the blurry old look
+  background: url("../../images/bg-top.jpg") repeat-x 0 0 / 256px 480px,
+    #1c5d99 url("../../images/bg.jpg") repeat 0 0 / 256px 256px;
 }
 a {
   color: $link;
