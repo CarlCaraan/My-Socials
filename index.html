@@ -49,7 +49,7 @@
 			<div class="box">
 				<h3>Page Visits</h3>
 				<div class="box-body center">
-					<p><span id="counter">1</span> times</p>
+					<p id="counter">Loading...</p>
 				</div>
 			</div>
 		</div>
@@ -85,11 +85,18 @@
 
 <script type="text/javascript">
 //<![CDATA[
-// Visit counter: adds 1 every time this browser opens the page
-try {
-	localStorage.visits = Number(localStorage.visits || 0) + 1;
-	document.getElementById('counter').innerHTML = localStorage.visits;
-} catch (e) {}
+// Page visits: total from all visitors, kept by the free Abacus counter service
+fetch('https://abacus.jasoncameron.dev/hit/carlcaraan-my-socials/visits')
+	.then(function (response) {
+		if (!response.ok) throw new Error('Counter error ' + response.status);
+		return response.json();
+	})
+	.then(function (data) {
+		document.getElementById('counter').textContent = data.value + (data.value === 1 ? ' time' : ' times');
+	})
+	.catch(function () {
+		document.getElementById('counter').textContent = 'Not available';
+	});
 
 // Respect the visitor's "reduce motion" setting
 if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
